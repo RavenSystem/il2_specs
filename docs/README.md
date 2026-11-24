@@ -1,5 +1,5 @@
 
-Date: 2026-08-10 - Game version: 7.008 [ [Sponsor this project](https://paypal.me/ravensystem) ] [ [GitHub](https://github.com/RavenSystem/il2_specs) ]
+Date: 2026-11-24 - Game version: 8.001 [ [Sponsor this project](https://paypal.me/ravensystem) ] [ [GitHub](https://github.com/RavenSystem/il2_specs) ]
 
 [ [Game Manuals](#game-manuals) ] [ [Tools](#tools) ]
 
@@ -127,6 +127,7 @@ Date: 2026-08-10 - Game version: 7.008 [ [Sponsor this project](https://paypal.m
 <option value="#yak-9-ser1">Yak-9 ser.1</option>
 <option value="#yak-9t-ser1">Yak-9T ser.1</option>
 <option value="">--- Vehicles</option>
+<option value="#"></option>
 <option value="#churchill-iv">Churchill IV</option>
 <option value="#gaz-mm-72-k">GAZ-MM 72-K</option>
 <option value="#kv-1s-chtz-1943">KV-1s ChTZ (1943)</option>
@@ -862,6 +863,12 @@ Date: 2026-08-10 - Game version: 7.008 [ [Sponsor this project](https://paypal.m
 <table><tbody><tr><td style="text-align: center"><a href="https://raw.githubusercontent.com/RavenSystem/il2_specs/refs/heads/main/images/yak9ts1.png"><img src="https://raw.githubusercontent.com/RavenSystem/il2_specs/refs/heads/main/images/yak9ts1.png"></a></td><td width="25%" style="text-align: center"><a href="https://raw.githubusercontent.com/RavenSystem/il2_specs/refs/heads/main/pilots_notes/yak9ts1.png"><img src="https://raw.githubusercontent.com/RavenSystem/il2_specs/refs/heads/main/pilots_notes/yak9ts1.png"></a></td></tr></tbody></table>
 
 ## Vehicles
+
+### BA-64  
+
+[ [chs](vehicles/ba64.chs.md) ] [ [eng](vehicles/ba64.eng.md) ] [ [fra](vehicles/ba64.fra.md) ] [ [ger](vehicles/ba64.ger.md) ] [ [rus](vehicles/ba64.rus.md) ] [ [spa](vehicles/ba64.spa.md) ] 
+
+<table><tbody><tr><td style="text-align: center"><a href="https://raw.githubusercontent.com/RavenSystem/il2_specs/refs/heads/main/images/ba64.png"><img src="https://raw.githubusercontent.com/RavenSystem/il2_specs/refs/heads/main/images/ba64.png"></a></td></tr></tbody></table>
 
 ### Churchill IV  
 
