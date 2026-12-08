@@ -1,5 +1,5 @@
 
-Date: 2026-11-24 - Game version: 8.001 [ [Sponsor this project](https://paypal.me/ravensystem) ] [ [GitHub](https://github.com/RavenSystem/il2_specs) ]
+Date: 2026-12-08 - Game version: 8.002 [ [Sponsor this project](https://paypal.me/ravensystem) ] [ [GitHub](https://github.com/RavenSystem/il2_specs) ]
 
 [ [Game Manuals](#game-manuals) ] [ [Tools](#tools) ]
 
@@ -127,7 +127,7 @@ Date: 2026-11-24 - Game version: 8.001 [ [Sponsor this project](https://paypal.m
 <option value="#yak-9-ser1">Yak-9 ser.1</option>
 <option value="#yak-9t-ser1">Yak-9T ser.1</option>
 <option value="">--- Vehicles</option>
-<option value="#"></option>
+<option value="#ba-64">BA-64</option>
 <option value="#churchill-iv">Churchill IV</option>
 <option value="#gaz-mm-72-k">GAZ-MM 72-K</option>
 <option value="#kv-1s-chtz-1943">KV-1s ChTZ (1943)</option>
